@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>3D Elektrik Alan (İtme) - Düzeltilmiş Kod</title>
+    <script src="https://aframe.io/releases/1.2.0/aframe.min.js"></script>
+    <script src="https://raw.githack.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></script>
+  </head>
+  <body style="margin: 0; overflow: hidden;">
+    <a-scene embedded arjs="sourceType: webcam; debugUIEnabled: false;">
+      
+      <a-marker preset="hiro">
+        
+        <a-sphere position="-1 0 0" radius="0.15" color="#0000FF">
+          <a-text value="-" align="center" position="0 0 0.2" scale="1.5 1.5 1.5"></a-text>
+        </a-sphere>
+
+        <a-sphere position="1 0 0" radius="0.15" color="#0000FF">
+          <a-text value="-" align="center" position="0 0 0.2" scale="1.5 1.5 1.5"></a-text>
+        </a-sphere>
+
+        <a-entity position="0 0 0">
+           <a-entity line="start: -0.8 0.1 0; end: -0.1 0.8 0; color: white"></a-entity>
+           <a-entity line="start: 0.8 0.1 0; end: 0.1 0.8 0; color: white"></a-entity>
+           <a-cone color="white" radius-bottom="0.02" height="0.05" position="-0.75 0.15 0" rotation="0 0 110"></a-cone>
+           <a-cone color="white" radius-bottom="0.02" height="0.05" position="0.75 0.15 0" rotation="0 0 70"></a-cone>
+
+           <a-entity line="start: -0.8 -0.1 0; end: -0.1 -0.8 0; color: white"></a-entity>
+           <a-entity line="start: 0.8 -0.1 0; end: 0.1 -0.8 0; color: white"></a-entity>
+           <a-cone color="white" radius-bottom="0.02" height="0.05" position="-0.75 -0.15 0" rotation="0 0 250"></a-cone>
+           <a-cone color="white" radius-bottom="0.02" height="0.05" position="0.75 -0.15 0" rotation="0 0 290"></a-cone>
+        </a-entity>
+
+        <a-entity position="-1 0 0">
+           <a-entity rotation="0 0 135">
+             <a-entity line="start: 0.2 0 0; end: 0.8 0 0; color: white"></a-entity>
+             <a-cone color="white" radius-bottom="0.02" height="0.05" position="0.25 0 0" rotation="0 0 90"></a-cone>
+           </a-entity>
+           <a-entity rotation="0 0 180">
+             <a-entity line="start: 0.2 0 0; end: 0.8 0 0; color: white"></a-entity>
+             <a-cone color="white" radius-bottom="0.02" height="0.05" position="0.25 0 0" rotation="0 0 90"></a-cone>
+           </a-entity>
+           <a-entity rotation="0 0 225">
+             <a-entity line="start: 0.2 0 0; end: 0.8 0 0; color: white"></a-entity>
+             <a-cone color="white" radius-bottom="0.02" height="0.05" position="0.25 0 0" rotation="0 0 90"></a-cone>
+           </a-entity>
+        </a-entity>
+
+        <a-entity position="1 0 0">
+           <a-entity rotation="0 0 45">
+             <a-entity line="start: 0.2 0 0; end: 0.8 0 0; color: white"></a-entity>
+             <a-cone color="white" radius-bottom="0.02" height="0.05" position="0.25 0 0" rotation="0 0 90"></a-cone>
+           </a-entity>
+           <a-entity rotation="0 0 0">
+             <a-entity line="start: 0.2 0 0; end: 0.8 0 0; color: white"></a-entity>
+             <a-cone color="white" radius-bottom="0.02" height="0.05" position="0.25 0 0" rotation="0 0 90"></a-cone>
+           </a-entity>
+           <a-entity rotation="0 0 -45">
+             <a-entity line="start: 0.2 0 0; end: 0.8 0 0; color: white"></a-entity>
+             <a-cone color="white" radius-bottom="0.02" height="0.05" position="0.25 0 0" rotation="0 0 90"></a-cone>
+           </a-entity>
+        </a-entity>
+
+      </a-marker>
+
+      <a-entity camera></a-entity>
+    </a-scene>
+  </body>
+</html>
